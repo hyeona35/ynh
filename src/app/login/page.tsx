@@ -12,7 +12,9 @@ export default function LoginPage() {
   const { login, user } = useApp();
 
   const [classNameDraft, setClassNameDraft] = useState<string | null>(null);
-  const [studentNumberDraft, setStudentNumberDraft] = useState<string | null>(null);
+  const [studentNumberDraft, setStudentNumberDraft] = useState<string | null>(
+    null,
+  );
   const [nameDraft, setNameDraft] = useState<string | null>(null);
   const [error, setError] = useState("");
 
@@ -48,14 +50,18 @@ export default function LoginPage() {
           기흥고 학습 Q&amp;A
         </h1>
 
-        <form onSubmit={handleSubmit} className="flex-1 flex flex-col" noValidate>
+        <form
+          onSubmit={handleSubmit}
+          className="flex-1 flex flex-col"
+          noValidate
+        >
           <div className="space-y-5">
             <div>
               <label
                 htmlFor="login-class"
                 className="block text-[14px] font-semibold text-neutral-800 mb-2 pl-1"
               >
-                반
+                학번
               </label>
               <input
                 id="login-class"
@@ -65,7 +71,7 @@ export default function LoginPage() {
                   setClassNameDraft(e.target.value);
                   if (error) setError("");
                 }}
-                placeholder="예: 2학년 3반"
+                placeholder="예: 203"
                 autoComplete="organization"
                 className="w-full rounded-2xl bg-[#F3F4F6] px-4 py-3.5 text-[15px] text-neutral-900 placeholder:text-neutral-400 outline-none focus:ring-2 focus:ring-[#3B82F6]/40 focus:bg-[#EEF2F6] transition-all"
               />
@@ -115,7 +121,10 @@ export default function LoginPage() {
           </div>
 
           {error && (
-            <p role="alert" className="mt-4 text-sm text-red-500 font-medium text-center">
+            <p
+              role="alert"
+              className="mt-4 text-sm text-red-500 font-medium text-center"
+            >
               {error}
             </p>
           )}

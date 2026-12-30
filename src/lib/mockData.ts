@@ -11,8 +11,7 @@ export function createInitialQuestions(
     {
       id: "q-1",
       title: "제 개인 서버에서는 작동하는데 배포가 안되는것 같아요",
-      content:
-        "23분내로 배포하고 잘 수 있을까요? 로컬에선 100% 돌아가는데 빌드만 올리면 터집니다",
+      content: "23분내로 배포하고 잘 수 있을까요?",
       authorName: "김정현",
       authorClass: "2학년 5반",
       authorInitial: "A",
@@ -26,8 +25,7 @@ export function createInitialQuestions(
           authorName: "히노모리 시호",
           authorInitial: "히",
           authorColor: "#BBDD22",
-          content:
-            "히노모리 시호 개존잘. 그건 그렇고 환경변수(.env) 빼먹고 올린 거 아니야? 대충 넘어가지 말고 에러 로그 첫 줄부터 똑바로 읽어.",
+          content: "히노모리 시호 개존잘",
           createdAt: now - 1 * HOUR,
         },
         {
@@ -36,7 +34,7 @@ export function createInitialQuestions(
           authorInitial: "미",
           authorColor: "#33CCBB",
           content:
-            "포트 번호 3939로 제대로 열려 있는지 확인해 봐! 누군가의 마음에서 태어난 세카이...가 아니라 방화벽이 막고 있을지도 몰라.",
+            "로컬이랑 배포 환경의 Node 버전이나 환경변수(.env)가 다를 때 자주 발생합니다. 빌드 에러 로그랑 3939 같은 포트 바인딩 설정부터 확인해 보세요.",
           createdAt: now - 39 * MIN,
         },
       ],
@@ -44,8 +42,7 @@ export function createInitialQuestions(
     {
       id: "q-2",
       title: "계정서버가 안켜지는것 같아요",
-      content:
-        "제발 살려주세요 내일 시연인데 새벽 1시에 DB 커넥션이 죽었습니다",
+      content: "제발 살려주세요",
       authorName: "웹팀",
       authorClass: "코딩부",
       authorInitial: "코",
@@ -60,7 +57,7 @@ export function createInitialQuestions(
           authorInitial: "카",
           authorColor: "#BB6688",
           content:
-            "새벽 1시... 딱 작업 시작할 시간이네. 나도 컵라면 먹으면서 작업하다가 프로젝트 날린 적 있어. 일단 백업 로그부터 확인해 봐...",
+            "새벽 1시(25시) 기준으로 배치 작업이나 인증서 갱신이 겹치면서 프로세스가 종료됐을 수 있습니다. 서버 로그부터 확인해 보세요.",
           createdAt: now - 4 * HOUR,
         },
         {
@@ -69,7 +66,7 @@ export function createInitialQuestions(
           authorInitial: "미",
           authorColor: "#DDAACC",
           content:
-            "어라라~ 나이트코드도 가끔 먹통 되던데ㅋㅋ 혹시 인증 토큰 만료된 거 아냐? 아니면 서버실 멀티탭 누가 발로 찼다거나~",
+            "DB 커넥션 풀이 꽉 찼거나 인증용 시크릿 키가 누락된 경우에도 부팅 단계에서 바로 꺼집니다.",
           createdAt: now - 3 * HOUR,
         },
         {
@@ -78,7 +75,7 @@ export function createInitialQuestions(
           authorInitial: "에",
           authorColor: "#CCAA88",
           content:
-            "야 밤새다가 진짜 쓰러진다;; 그래도 복구됐다니 다행이네. 배포 끝나면 인증샷 올려, 좋아요 눌러줄 테니까.",
+            "일단 직전 커밋으로 롤백해서 서버부터 살려두고, 로컬에서 원인 따로 재현해 보는 게 빠릅니다.",
           createdAt: now - 2.5 * HOUR,
         },
       ],
@@ -86,8 +83,7 @@ export function createInitialQuestions(
     {
       id: "q-3",
       title: "제 등급이 이상해요",
-      content:
-        "제가 이렇게 멍청할리 없어요 분명 다 맞은 것 같은데 왜 5등급이죠?",
+      content: "제가 이렇게 멍청할리 없어요",
       authorName: "김기흉",
       authorClass: "3학년 13반",
       authorInitial: "김",
@@ -102,7 +98,7 @@ export function createInitialQuestions(
           authorInitial: "마",
           authorColor: "#8888CC",
           content:
-            "OMR 마킹이 한 칸씩 밀린 게 아닐까? ...뭐, 등급이 어떻든 사실 잘 모르겠지만. 일단 기출 오답부터 다시 정리해 봐.",
+            "OMR 마킹이 한 칸 밀렸거나 서술형 부분 점수가 누락됐을 수 있습니다. 성적 이의신청 기간에 채점지 확인 요청해 보세요.",
           createdAt: now - 45 * MIN,
         },
         {
@@ -111,7 +107,7 @@ export function createInitialQuestions(
           authorInitial: "츠",
           authorColor: "#FFBB00",
           content:
-            "하하하! 좌절하기엔 이르다! 미래의 스타에게 시련은 당연한 법! 이 몸과 함께 오늘 밤새워 특훈이다!",
+            "동점자가 많아서 중간 석차가 뒤로 밀렸을 가능성도 있습니다. 원점수랑 석차백분율을 같이 확인하는 게 정확합니다.",
           createdAt: now - 30 * MIN,
         },
         {
@@ -120,18 +116,18 @@ export function createInitialQuestions(
           authorInitial: "네",
           authorColor: "#33DD99",
           content:
-            "시끄러워... 그냥 공부를 덜 한 거잖아. 현실 부정하지 말고 교과서나 펴.",
+            "시험 평균이 높게 나오면 1~2점 차이로 등급 컷이 크게 갈립니다. 수행평가랑 다음 지필 비중으로 만회하는 수밖에 없어요.",
           createdAt: now - 15 * MIN,
         },
       ],
     },
     {
       id: "q-4",
-      title: "물리1 역학적 에너지 보존이랑 로켓 추진력 계산 질문",
+      title: "물리1 탄성 퍼텐셜 에너지랑 최고점 높이 계산 질문",
       content:
-        "학교 축제 무대 연출용으로 사람 크기 로봇을 15m 높이로 쏘아 올리려는데 안전 착지용 용수철 상수를 얼마로 잡아야 할까요? 아, 피망 비유는 빼고 설명해주세요.",
+        "용수철로 물체를 수직 발사해서 15m 높이까지 올릴 때 필요한 용수철 상수 k를 구하는 문제에서 단위 변환을 자꾸 실수하는데 풀이 순서 정리해주실 분 계신가요?",
       authorName: "카미시로 루이",
-      authorClass: "카미야마 2-B",
+      authorClass: "2학년 2반",
       authorInitial: "루",
       authorTheme: "ocean-cyan",
       isMine: false,
@@ -144,27 +140,27 @@ export function createInitialQuestions(
           authorInitial: "토",
           authorColor: "#0077DD",
           content:
-            "15m 높이라니... 생각만 해도 현기증이 나는군. 공식은 mgh = 1/2 kx^2 를 쓰면 되지만, 안전을 위해 에어매트부터 까는 편이 좋겠다.",
+            "역학적 에너지 보존 법칙으로 1/2 kx^2 = mgh 식을 세우면 됩니다. 질량은 kg, 용수철 변형 길이 x는 m 단위로 먼저 통일하고 대입하세요.",
           createdAt: now - 40 * MIN,
         },
         {
           id: "a-10",
-          authorName: "쿠사나기 네네",
-          authorInitial: "네",
-          authorColor: "#33DD99",
+          authorName: "텐마 사키",
+          authorInitial: "사",
+          authorColor: "#FFDD44",
           content:
-            "잠깐, 네네로보 또 개조하려는 거지? 제발 폭발 기믹 좀 빼라고 몇 번을 말했잖아...",
+            "공기 저항 무시 조건이 있으면 중간 운동 에너지를 거치지 않고 탄성 퍼텐셜 에너지와 중력 퍼텐셜 에너지를 바로 등치시키면 계산이 깔끔합니다.",
           createdAt: now - 25 * MIN,
         },
       ],
     },
     {
       id: "q-5",
-      title: "정보 수행평가 파일이 자꾸 사라져요",
+      title: "정보 수행평가 프로젝트 파일이 자꾸 안 열려요",
       content:
-        "열심히 작성해서 바탕화면에 저장했는데 재부팅하니까 폴더가 안 보여요... 제가 노트북만 만지면 자꾸 고장 나는 것 같아요.",
+        "바탕화면에 저장해뒀는데 경로 오류가 뜨면서 실행이 안 됩니다. 파일 이름이나 폴더 경로 때문인가요?",
       authorName: "히노모리 시즈쿠",
-      authorClass: "미야마스자카 2-D",
+      authorClass: "2학년 4반",
       authorInitial: "시",
       authorTheme: "ocean-cyan",
       isMine: false,
@@ -177,7 +173,7 @@ export function createInitialQuestions(
           authorInitial: "아",
           authorColor: "#FB8AAC",
           content:
-            "시즈쿠!! 또 휴지통에 드래그해서 넣은 거 아니야?! 아무 키도 누르지 말고 그대로 있어, 내가 지금 원격으로 찾아줄게!",
+            "폴더 경로에 한글이나 공백, 특수문자가 들어가면 빌드 도구가 못 읽는 경우가 많습니다. C 드라이브 바로 아래 영문 폴더로 옮겨서 실행해 보세요.",
           createdAt: now - 2 * HOUR,
         },
         {
@@ -186,7 +182,7 @@ export function createInitialQuestions(
           authorInitial: "히",
           authorColor: "#BBDD22",
           content:
-            "언니, 어제 파일 이름에 특수문자 잔뜩 넣어서 경로 꼬인 거 내가 옮겨놨어. 문서 폴더 안쪽 확인해 봐.",
+            "OneDrive 동기화 경로(바탕화면 등)에 프로젝트가 있으면 파일 잠금 때문에 오류가 나기도 합니다. 일반 로컬 경로로 빼두는 게 안전합니다.",
           createdAt: now - 1.5 * HOUR,
         },
       ],
@@ -195,9 +191,9 @@ export function createInitialQuestions(
       id: "q-6",
       title: "확률과 통계 독립시행 질문 (0.4% 확률 200회 시행)",
       content:
-        "성공 확률이 0.4%인 특정 카드를 뽑으려고 독립시행을 200번 돌렸는데 한 번도 안 나왔습니다. 이게 수학적으로 말이 되나요? 진지하게 확률 계산 부탁드립니다.",
+        "성공 확률이 0.4%인 시행을 독립적으로 200번 반복했을 때 한 번도 성공하지 못할 확률이 실제로 얼마나 되나요? 체감상 너무 자주 나오는 것 같아서요.",
       authorName: "시노노메 아키토",
-      authorClass: "카미야마 1-C",
+      authorClass: "1학년 3반",
       authorInitial: "아",
       authorTheme: "rose-pink",
       isMine: false,
@@ -210,27 +206,27 @@ export function createInitialQuestions(
           authorInitial: "미",
           authorColor: "#FFCCAA",
           content:
-            "0.996의 200제곱이면 약 44.86%라서 생각보다 엄청 자주 일어나요! 저도 매번 천장 치는데... 힘내요, 아키토 군!",
+            "여사건으로 계산하면 (1 - 0.004)^200 = 0.996^200 ≈ 0.4486, 약 44.86%입니다. 거의 반반 수준이라 통계적으로 꽤 흔하게 발생합니다.",
           createdAt: now - 50 * MIN,
         },
         {
           id: "a-14",
-          authorName: "아오야기 토우야",
-          authorInitial: "토",
-          authorColor: "#0077DD",
+          authorName: "시라이시 안",
+          authorInitial: "안",
+          authorColor: "#00BBDD",
           content:
-            "아키토, 너무 상심하지 마라. 확률이 0이 아닌 이상 다음 10연차에는 나올 수도 있다. 팬케이크라도 먹고 기분 풀어.",
+            "기댓값(np)이 0.8회라 200회 기준으로는 0번 성공하는 경우가 꽤 높게 잡힙니다. 90% 이상 확률을 확보하려면 약 575회는 시행해야 합니다.",
           createdAt: now - 39 * MIN,
         },
       ],
     },
     {
       id: "q-7",
-      title: "음악 수행평가 작곡 BPM 질문 (240 이상)",
+      title: "음악 수행평가 작곡 과제 BPM 제한 질문",
       content:
-        "리듬게임 보스곡 느낌으로 BPM 240에 32비트 폭타 들어가는 곡을 짜봤는데 음악 선생님이 사람 손으로 칠 수 있냐고 반려하셨습니다. 어떡하죠?",
+        "BPM 240에 32비트 음표 위주로 미디 시퀀싱을 짜봤는데 실연 가능 여부 때문에 감점될까요? 템포를 낮춰서 제출하는 게 맞을지 고민입니다.",
       authorName: "호시노 이치카",
-      authorClass: "미야마스자카 1-C",
+      authorClass: "1학년 3반",
       authorInitial: "이",
       authorTheme: "emerald-mint",
       isMine: false,
